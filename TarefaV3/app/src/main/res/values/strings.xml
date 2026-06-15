@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TarefaFácil</string>
+    <string name="status_concluida">Concluída</string>
+    <string name="status_pendente">Pendente</string>
+
+    <string name="titulo_lista_tarefas">Minhas Tarefas</string>
+    <string name="lista_vazia">Nenhuma tarefa cadastrada.\nToque no + para adicionar.</string>
+    <string name="lista_busca_vazia">Nenhuma tarefa encontrada.</string>
+    <string name="cd_nova_tarefa">Nova tarefa</string>
+    <string name="hint_busca">Buscar por título…</string>
+    <string name="ordenar_data">Ordenar: mais recentes</string>
+    <string name="ordenar_status">Ordenar: pendentes primeiro</string>
+
+    <string name="titulo_detalhe">Detalhe da Tarefa</string>
+    <string name="label_titulo">Título</string>
+    <string name="label_status">Status</string>
+    <string name="label_data">Data de criação</string>
+    <string name="label_descricao">Descrição</string>
+    <string name="sem_descricao">Sem descrição</string>
+    <string name="btn_editar">Editar</string>
+    <string name="btn_excluir">Excluir</string>
+
+    <string name="hint_titulo">Título da tarefa</string>
+    <string name="hint_descricao">Descrição (opcional)</string>
+    <string name="label_concluida">Marcar como concluída</string>
+    <string name="btn_salvar">Salvar</string>
+</resources>
